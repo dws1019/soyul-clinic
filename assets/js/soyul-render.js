@@ -253,16 +253,16 @@
   /* ---------- 주소·지도 앱 ---------- */
   function links(data) {
     var p = data.place, c = data.clinic, name = c.name;
-    var q = encodeURIComponent(p.address), n = encodeURIComponent(name);
+    var n = encodeURIComponent(name); /* 지도 앱은 주소가 아니라 '소율한의원' 이름으로 찾는다(플레이스 리뷰 연결) */
     return {
       tel: 'tel:' + String(c.phone).replace(/[^0-9+]/g, ''),
       fullAddress: p.address + ', ' + p.building + ' ' + p.floor,
-      google: 'https://www.google.com/maps/dir/?api=1&destination=' + p.lat + '%2C' + p.lng + '&travelmode=transit',
+      google: 'https://www.google.com/maps/search/?api=1&query=' + n,
       googleEmbed: 'https://www.google.com/maps?q=' + p.lat + ',' + p.lng + '&z=17&hl=ko&output=embed',
-      naver: p.naverPlaceUrl || 'https://map.naver.com/p/search/' + q,
-      kakao: 'https://map.kakao.com/link/to/' + n + ',' + p.lat + ',' + p.lng,
-      tmapScheme: 'tmap://route?rGoName=' + n + '&rGoX=' + p.lng + '&rGoY=' + p.lat,
-      tmapIntent: 'intent://route?rGoName=' + n + '&rGoX=' + p.lng + '&rGoY=' + p.lat + '#Intent;scheme=tmap;package=com.skt.tmap.ku;end',
+      naver: p.naverPlaceUrl || 'https://map.naver.com/p/search/' + n,
+      kakao: 'https://map.kakao.com/?q=' + n,
+      tmapScheme: 'tmap://search?name=' + n,
+      tmapIntent: 'intent://search?name=' + n + '#Intent;scheme=tmap;package=com.skt.tmap.ku;end',
       tmapStore: 'https://apps.apple.com/kr/app/id431589174'
     };
   }

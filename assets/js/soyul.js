@@ -332,4 +332,37 @@
       io.observe(el);
     });
   })();
+
+  /* ---------- 첫 화면 대문 사진: 6초마다 천천히 겹쳐 바뀜 ----------
+     점 버튼으로 골라 보고, 멈춤 버튼으로 세울 수 있다. 마우스를 올리거나 키보드로 들어오면 잠시 멈춘다.
+     '동작 줄이기'를 켠 분께는 저절로 넘기지 않는다. */
+  (function () {
+    var box = doc.querySelector('[data-cover]'); if (!box) return;
+    var slides = box.querySelectorAll('.cover__slide'), dots = box.querySelectorAll('[data-go]'), btn = box.querySelector('[data-pause]');
+    var ctrl = box.querySelector('.cover__ctrl'); if (slides.length < 2 || !ctrl) return;
+    ctrl.hidden = false;
+    var cur = 0, timer = null, held = false;
+    var stopped = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    function show(n) {
+      cur = (n + slides.length) % slides.length;
+      for (var i = 0; i < slides.length; i++) {
+        var on = i === cur; slides[i].classList.toggle('is-on', on);
+        if (on) slides[i].removeAttribute('aria-hidden'); else slides[i].setAttribute('aria-hidden', 'true');
+        if (dots[i]) { if (on) dots[i].setAttribute('aria-current', 'true'); else dots[i].removeAttribute('aria-current'); }
+      }
+    }
+    function tick() { clearTimeout(timer); if (!stopped && !held && !doc.hidden) timer = setTimeout(function () { show(cur + 1); tick(); }, 6000); }
+    function setStopped(v) {
+      stopped = v; btn.setAttribute('aria-pressed', v ? 'true' : 'false');
+      btn.setAttribute('aria-label', v ? '사진 자동 넘김 다시 시작' : '사진 자동 넘김 멈추기'); tick();
+    }
+    for (var i = 0; i < dots.length; i++) dots[i].addEventListener('click', function () { show(+this.getAttribute('data-go')); tick(); });
+    btn.addEventListener('click', function () { setStopped(!stopped); });
+    box.addEventListener('mouseenter', function () { held = true; tick(); });
+    box.addEventListener('mouseleave', function () { held = false; tick(); });
+    box.addEventListener('focusin', function () { held = true; tick(); });
+    box.addEventListener('focusout', function () { held = false; tick(); });
+    doc.addEventListener('visibilitychange', tick);
+    setStopped(stopped);
+  })();
 })();

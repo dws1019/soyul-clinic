@@ -24,7 +24,7 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/RIDIBatang-a.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/GowunDodum-a.woff2" crossorigin>
 <script>document.documentElement.className+=' js'</script>
-<link rel="stylesheet" href="assets/css/soyul.css?v=85185a29">
+<link rel="stylesheet" href="assets/css/soyul.css?v=612d470a">
 
 <script type="application/ld+json" id="ld-clinic">{"@context":"https://schema.org","@type":"MedicalClinic","name":"소율한의원","alternateName":"Soyul Korean Medicine Clinic","url":"https://dws1019.github.io/soyul-clinic/","image":"https://dws1019.github.io/soyul-clinic/assets/img/og-image.jpg","logo":"https://dws1019.github.io/soyul-clinic/assets/img/icon-512.png","telephone":"+82-2-6338-1207","description":"몸의 근본을 살피고 나다운 리듬을 찾는 한의원. 귀 질환·척추통증·비만체형 진료. 구의역 2번 출구에서 걸어서 2분.","address":{"@type":"PostalAddress","streetAddress":"아차산로 415, 장안빌딩 2층 202호","addressLocality":"광진구","addressRegion":"서울특별시","postalCode":"05044","addressCountry":"KR"},"geo":{"@type":"GeoCoordinates","latitude":37.537977,"longitude":127.08869},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Thursday"],"opens":"09:30","closes":"18:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Friday"],"opens":"09:30","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","PublicHolidays"],"opens":"09:30","closes":"14:00"}],"sameAs":["https://blog.naver.com/book7504"]}</script>
 
@@ -92,10 +92,27 @@
 </dialog>
 <main id="main">
 
-<figure class="cover">
-  <img src="assets/img/space-desk.webp" srcset="assets/img/space-desk-960.webp 960w, assets/img/space-desk-1600.webp 1600w, assets/img/space-desk.webp 2400w" sizes="100vw" alt="갈색 소율한의원 로고가 걸린 아이보리색 벽 앞의 흰 접수 데스크" width="2400" height="1600" fetchpriority="high">
-  <figcaption class="cover__cap ui"><span class="serif">소율한의원</span><span>구의역 2번 출구 앞 · 장안빌딩 2층</span></figcaption>
-</figure>
+<section class="cover" aria-roledescription="carousel" aria-label="소율한의원 공간 사진" data-cover>
+  <div class="cover__slides" aria-live="off">
+    <div class="cover__slide is-on" role="group" aria-roledescription="slide" aria-label="1 / 4" style="--pos:50% 50%">
+      <img src="assets/img/hero-logo.webp" srcset="assets/img/hero-logo-960.webp 960w, assets/img/hero-logo-1600.webp 1600w, assets/img/hero-logo.webp 2400w" sizes="100vw" alt="아이보리색 벽에 걸린 갈색 소율한의원 로고와 영문 이름" width="2400" height="1600" fetchpriority="high">
+    </div>
+    <div class="cover__slide" role="group" aria-roledescription="slide" aria-label="2 / 4" aria-hidden="true" style="--pos:45% 55%">
+      <img src="assets/img/hero-lobby.webp" srcset="assets/img/hero-lobby-960.webp 960w, assets/img/hero-lobby-1600.webp 1600w, assets/img/hero-lobby.webp 2400w" sizes="100vw" alt="곡선 조명 천장 아래 소율한의원 로고가 걸린 벽과 흰 접수 데스크가 보이는 대기실 전경" width="2400" height="1600" loading="lazy" decoding="async">
+    </div>
+    <div class="cover__slide" role="group" aria-roledescription="slide" aria-label="3 / 4" aria-hidden="true" style="--pos:45% 50%">
+      <img src="assets/img/hero-exam.webp" srcset="assets/img/hero-exam-960.webp 960w, assets/img/hero-exam-1600.webp 1600w, assets/img/hero-exam.webp 2400w" sizes="100vw" alt="둥근 아치 입구와 유리 칸막이 너머로 보이는 검사실 입구" width="2400" height="1600" loading="lazy" decoding="async">
+    </div>
+    <div class="cover__slide" role="group" aria-roledescription="slide" aria-label="4 / 4" aria-hidden="true" style="--pos:50% 50%">
+      <img src="assets/img/hero-treat.webp" srcset="assets/img/hero-treat-960.webp 960w, assets/img/hero-treat-1600.webp 1600w, assets/img/hero-treat.webp 2400w" sizes="100vw" alt="베이지색 커튼으로 나뉜 치료실 칸들과 치료 베드가 이어진 치료실 전경" width="2400" height="1600" loading="lazy" decoding="async">
+    </div>
+  </div>
+  <p class="cover__cap ui"><span class="serif">소율한의원</span><span>구의역 2번 출구 앞 · 장안빌딩 2층</span></p>
+  <div class="cover__ctrl ui" hidden>
+    <button type="button" class="cover__dot" data-go="0" aria-label="1번째 사진 보기: 소율 로고" aria-current="true"></button><button type="button" class="cover__dot" data-go="1" aria-label="2번째 사진 보기: 대기실"></button><button type="button" class="cover__dot" data-go="2" aria-label="3번째 사진 보기: 검사실 입구"></button><button type="button" class="cover__dot" data-go="3" aria-label="4번째 사진 보기: 치료실"></button>
+    <button type="button" class="cover__pause" data-pause aria-label="사진 자동 넘김 멈추기"><span aria-hidden="true"></span></button>
+  </div>
+</section>
 
 <section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__grid">
@@ -198,7 +215,6 @@
           <li>전 365청원한의원 진료원장</li>
           <li>대한약침학회 정회원</li>
           <li>대한침도의학회 정규과정 수료</li>
-          <li>한방비만치료 인증한의사</li>
           <li>심리상담사 1급</li>
         </ul>
         <a class="link" href="doctor.html">약력과 인사말 보기</a>
@@ -233,7 +249,7 @@
       </div>
       <div class="prep__body">
         <h3 class="sub-h ui">개원일기</h3>
-        <div data-soyul="posts" data-cat="개원일기" data-limit="3" data-brief="1"><ul class="posts"><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224470607213" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-11-09">2026.11.09</time></span><span class="posts__title">한의원 개원일기 ⑤ 인테리어(목공) 드디어 시작 + 고향 다녀오기</span><span class="sr"> (새 창)</span></a></li><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224466794296" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-11-06">2026.11.06</time></span><span class="posts__title">한의원 개원일기 ④ 이전 직장을 퇴사하며 + 철거공사 시작</span><span class="sr"> (새 창)</span></a></li><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224466364764" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-11-05">2026.11.05</time></span><span class="posts__title">한의원 개원일기 ③ 간판 시안 및 로고 정하기</span><span class="sr"> (새 창)</span></a></li></ul></div>
+        <div data-soyul="posts" data-cat="개원일기" data-limit="3" data-brief="1"><ul class="posts"><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224504350682" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-12-04">2026.12.04</time></span><span class="posts__title">한의원 개원일기 ⑩ 간판 설치, 의료기기 교육, 정신없는 개원 직전의 일상</span><span class="sr"> (새 창)</span></a></li><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224494647604" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-11-27">2026.11.27</time></span><span class="posts__title">한의원 개원일기 ⑨ 직접 만드는 게시물부터 마케팅 공부, 개원 선물 준비까지</span><span class="sr"> (새 창)</span></a></li><li data-cat="개원일기"><a href="https://blog.naver.com/book7504/224488372580" target="_blank" rel="noopener"><span class="posts__meta"><time datetime="2026-11-23">2026.11.23</time></span><span class="posts__title">한의원 개원일기 ⑧ 광진구보건소 의료기관 개설신고 + 다가오는 연말 그리고 선택의 연속</span><span class="sr"> (새 창)</span></a></li></ul></div>
       </div>
     </div>
   </div>
@@ -245,7 +261,7 @@
       <h2 id="faq-t">자주 묻는 질문</h2>
       <p><a class="link" href="faq.html">질문 전체 보기</a></p>
     </div>
-    <div class="ledger__body" data-soyul="faq" data-featured="1" data-limit="7"><div class="faq"><details class="faq__item" data-cat="진료시간"><summary><span class="faq__q">주말과 공휴일에도 진료하나요?</span></summary><div class="faq__a"><p>네. 토요일·일요일과 공휴일에는 오전 9시 30분부터 오후 2시까지 점심시간 없이 진료합니다. 매주 수요일은 휴진입니다.</p></div></details><details class="faq__item" data-cat="예약·접수"><summary><span class="faq__q">예약 없이 방문해도 되나요?</span></summary><div class="faq__a"><p>예약 없이 오셔도 진료받으실 수 있습니다. 다만 처음 오실 때는 이야기를 충분히 듣느라 시간이 조금 더 걸리니, 오시기 전에 예약해 주시면 기다림을 줄일 수 있습니다.</p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">구의역에서 어떻게 가나요?</span></summary><div class="faq__a"><p>2호선 구의역 2번 출구로 나와 강변역 방향으로 약 150m, 걸어서 2분쯤 오시면 횡단보도 바로 앞에 장안빌딩이 있습니다. 2층 202호입니다. 구의역 이스트폴 쪽에서는 그 횡단보도만 건너면 바로 앞입니다.<br><a href="location.html">오시는 길 자세히 보기</a></p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">주차할 수 있나요?</span></summary><div class="faq__a"><p>건물 안에는 주차할 수 없습니다. 차로 오실 때는 걸어서 3분 거리의 구의1동 공영주차장(자양로18길 78)을 이용해 주세요. 주차 요금은 소율한의원에서 지원해 드리며, 자세한 방법은 방문하실 때 안내해 드립니다.</p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">엘리베이터가 있나요?</span></summary><div class="faq__a"><p>아쉽게도 건물에 엘리베이터가 없습니다. 1층 입구에서 계단으로 한 층 올라오시면 2층입니다. 계단을 오르기 어려우신 분은 오시기 전에 전화로 알려 주세요.</p></div></details><details class="faq__item" data-cat="치료"><summary><span class="faq__q">어떤 증상을 진료하나요?</span></summary><div class="faq__a"><p>목·어깨·허리·무릎 같은 척추와 관절의 통증, 이명·난청·어지럼증 같은 귀 질환, 체중과 체형 관리를 중심으로 진료합니다. 그 밖의 증상도 편하게 문의해 주세요.<br><a href="clinic.html">진료 안내 보기</a></p></div></details><details class="faq__item" data-cat="비용"><summary><span class="faq__q">건강보험이 적용되나요?</span></summary><div class="faq__a"><p>침·뜸·부항 등 기본 한방 치료와 근골격계 질환의 추나요법은 건강보험이 적용됩니다. 약침과 한약 등 일부 치료는 비급여이며, 비용은 진료 전에 미리 안내해 드립니다.<br><a href="guide.html#fee">비용 안내 보기</a></p></div></details></div></div>
+    <div class="ledger__body" data-soyul="faq" data-featured="1" data-limit="7"><div class="faq"><details class="faq__item" data-cat="진료시간"><summary><span class="faq__q">주말과 공휴일에도 진료하나요?</span></summary><div class="faq__a"><p>네. 토요일·일요일과 공휴일에는 오전 9시 30분부터 오후 2시까지 점심시간 없이 진료합니다. 매주 수요일은 휴진입니다.</p></div></details><details class="faq__item" data-cat="예약·접수"><summary><span class="faq__q">예약 없이 방문해도 되나요?</span></summary><div class="faq__a"><p>예약 없이 오셔도 진료받으실 수 있습니다. 다만 처음 오실 때는 이야기를 충분히 듣느라 시간이 조금 더 걸리니, 오시기 전에 예약해 주시면 기다림을 줄일 수 있습니다.</p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">구의역에서 어떻게 가나요?</span></summary><div class="faq__a"><p>2호선 구의역 2번 출구로 나와 강변역 방향으로 약 150m, 걸어서 2분쯤 오시면 횡단보도 바로 앞에 장안빌딩이 있습니다. 2층 202호입니다. 구의역 이스트폴 쪽에서는 그 횡단보도만 건너면 바로 앞입니다.<br><a href="location.html">오시는 길 자세히 보기</a></p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">주차할 수 있나요?</span></summary><div class="faq__a"><p>건물 안에는 주차할 수 없습니다. 차로 오실 때는 걸어서 3분 거리의 구의1동 공영주차장(자양로18길 78) 등 주변 주차장을 이용해 주세요. 주차가 어려우시면 오시기 전에 전화 주시거나 데스크에 말씀해 주세요. 근처에 주차할 수 있는 방법을 안내해 드립니다.</p></div></details><details class="faq__item" data-cat="오시는 길·주차"><summary><span class="faq__q">엘리베이터가 있나요?</span></summary><div class="faq__a"><p>아쉽게도 건물에 엘리베이터가 없습니다. 1층 입구에서 계단으로 한 층 올라오시면 2층입니다. 계단을 오르기 어려우신 분은 오시기 전에 전화로 알려 주세요.</p></div></details><details class="faq__item" data-cat="치료"><summary><span class="faq__q">어떤 증상을 진료하나요?</span></summary><div class="faq__a"><p>목·어깨·허리·무릎 같은 척추와 관절의 통증, 이명·난청·어지럼증 같은 귀 질환, 체중과 체형 관리를 중심으로 진료합니다. 그 밖의 증상도 편하게 문의해 주세요.<br><a href="clinic.html">진료 안내 보기</a></p></div></details><details class="faq__item" data-cat="비용"><summary><span class="faq__q">건강보험이 적용되나요?</span></summary><div class="faq__a"><p>침·뜸·부항 등 기본 한방 치료와 근골격계 질환의 추나요법은 건강보험이 적용됩니다. 약침과 한약 등 일부 치료는 비급여이며, 비용은 진료 전에 미리 안내해 드립니다.<br><a href="guide.html#fee">비용 안내 보기</a></p></div></details></div></div>
   </div>
 </section>
 
@@ -257,12 +273,12 @@
       <address class="place__addr"><span data-soyul="address">서울특별시 광진구 아차산로 415</span><br><span data-soyul="building">장안빌딩 2층 202호</span></address>
       <ul class="apps ui" aria-label="지도 앱으로 길찾기">
         <li><a href="https://apps.apple.com/kr/app/id431589174" data-tmap><span>티맵</span><small>내비게이션 길안내</small></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&destination=37.537977%2C127.08869&travelmode=transit" data-soyul="map-google" target="_blank" rel="noopener"><span>구글맵</span><small>대중교통 길찾기</small></a></li>
-        <li><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B4%91%EC%A7%84%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%20415" data-soyul="map-naver" target="_blank" rel="noopener"><span>네이버 지도</span><small>위치 보기</small></a></li>
-        <li><a href="https://map.kakao.com/link/to/%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90,37.537977,127.08869" data-soyul="map-kakao" target="_blank" rel="noopener"><span>카카오맵</span><small>길찾기</small></a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90" data-soyul="map-google" target="_blank" rel="noopener"><span>구글맵</span><small>대중교통 길찾기</small></a></li>
+        <li><a href="https://map.naver.com/p/search/%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90" data-soyul="map-naver" target="_blank" rel="noopener"><span>네이버 지도</span><small>위치 보기</small></a></li>
+        <li><a href="https://map.kakao.com/?q=%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90" data-soyul="map-kakao" target="_blank" rel="noopener"><span>카카오맵</span><small>길찾기</small></a></li>
       </ul>
       <button class="copy ui" type="button" data-copy-address>주소 복사</button>
-      <p class="place__park ui">건물 안에는 주차할 수 없고 엘리베이터가 없습니다. 차로 오시면 걸어서 3분 거리의 구의1동 공영주차장 요금을 지원해 드립니다.</p>
+      <p class="place__park ui">건물 안에는 주차할 수 없고 엘리베이터가 없습니다. 차로 오실 때 주차가 어려우시면 데스크에 말씀해 주세요. 가까운 주차 방법을 안내해 드립니다.</p>
       <p><a class="link" href="location.html">오시는 길 자세히 보기</a></p>
     </div>
     <div class="place__map"><svg class="map" viewBox="0 0 600 474" role="img" aria-labelledby="home-map-t home-map-d" xmlns="http://www.w3.org/2000/svg">
@@ -301,7 +317,7 @@
   <rect x="268" y="14" width="46" height="46" rx="12" class="m-line m-box"/>
   <text x="291" y="46" class="m-num m-brown" text-anchor="middle">P</text>
   <text x="256" y="33" class="m-md" text-anchor="end">구의1동 공영주차장</text>
-  <text x="256" y="58" class="m-sm" text-anchor="end">걸어서 3분, 주차 요금 지원</text>
+  <text x="256" y="58" class="m-sm" text-anchor="end">걸어서 3분</text>
   <path d="M314 46C356 58 382 100 382 238" class="m-dash"/>
 
   <!-- 2번 출구에서 걷는 길 -->
@@ -364,7 +380,7 @@
           <h2>오시는 길</h2>
           <address><span data-soyul="address">서울특별시 광진구 아차산로 415</span><br><span data-soyul="building">장안빌딩 2층 202호</span></address>
           <p>2호선 구의역 2번 출구에서 걸어서 2분</p>
-          <p>건물 안에는 주차할 수 없습니다. 구의1동 공영주차장을 이용해 주세요.</p>
+          <p>건물 안에는 주차할 수 없습니다. 주차가 어려우시면 데스크에 말씀해 주세요.</p>
           <a class="foot-link" href="location.html">오시는 길 자세히</a>
         </div>
         <div>
@@ -422,13 +438,13 @@
   <div class="sheet__head"><h2 id="dlg-tmap-t">티맵은 휴대폰에서 열립니다</h2><button class="ui" type="button" data-close>닫기</button></div>
   <p class="sheet__lede">티맵 길안내는 스마트폰 앱으로 연결됩니다. 휴대폰으로 이 페이지를 열어 ‘티맵’을 눌러 주세요. 지금 컴퓨터에서는 아래 지도로 확인하실 수 있습니다.</p>
   <div class="sheet__actions">
-    <a class="btn btn--primary" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B4%91%EC%A7%84%EA%B5%AC%20%EC%95%84%EC%B0%A8%EC%82%B0%EB%A1%9C%20415" data-soyul="map-naver" target="_blank" rel="noopener">네이버 지도 열기</a>
-    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=37.537977%2C127.08869&travelmode=transit" data-soyul="map-google" target="_blank" rel="noopener">구글맵 열기</a>
+    <a class="btn btn--primary" href="https://map.naver.com/p/search/%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90" data-soyul="map-naver" target="_blank" rel="noopener">네이버 지도 열기</a>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%86%8C%EC%9C%A8%ED%95%9C%EC%9D%98%EC%9B%90" data-soyul="map-google" target="_blank" rel="noopener">구글맵 열기</a>
   </div>
 </dialog>
 <div class="toast ui" role="status" aria-live="polite" hidden></div>
-<script src="assets/js/soyul-data.js?v=85185a29"></script>
-<script src="assets/js/soyul-render.js?v=85185a29"></script>
-<script src="assets/js/soyul.js?v=85185a29" defer></script>
+<script src="assets/js/soyul-data.js?v=612d470a"></script>
+<script src="assets/js/soyul-render.js?v=612d470a"></script>
+<script src="assets/js/soyul.js?v=612d470a" defer></script>
 </body>
 </html>
