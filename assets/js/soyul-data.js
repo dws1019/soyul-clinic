@@ -57,12 +57,18 @@ window.SOYUL_DATA = {
   "hero": {"video": "", "poster": ""},
 
   "photos": [
-    {"src": "assets/img/prep-exterior.webp", "title": "장안빌딩 2층", "caption": "2026년 11월, 개원 안내 현수막이 걸렸습니다", "alt": "횡단보도 앞 갈색 벽돌 건물 2층에 노란 바탕의 ‘소율한의원 12월 초 개원 예정’ 현수막이 걸려 있는 모습"},
-    {"src": "assets/img/prep-stairs-1.webp", "title": "건물 입구", "caption": "1층 입구로 들어와 계단으로 올라옵니다", "alt": "건물 1층 입구 안쪽의 복도와 2층으로 올라가는 계단"},
-    {"src": "assets/img/prep-stairs-2.webp", "title": "2층 계단참", "caption": "한 층만 올라오면 2층입니다", "alt": "층별 안내판이 붙어 있는 2층 계단참"},
-    {"src": "assets/img/prep-before.webp", "title": "공사 전", "caption": "싱크대와 장판, 벽지가 그대로 있던 때", "alt": "흰 싱크대와 창문이 있는 공사 전의 빈 사무실"},
-    {"src": "assets/img/prep-after.webp", "title": "철거 공사", "caption": "11월 초, 모두 뜯어내고 새로 시작했습니다", "alt": "벽지와 장판을 뜯어낸 넓은 빈 공간과 기둥"},
-    {"src": "assets/img/prep-wood.webp", "title": "목공 공사", "caption": "목공 사흘 만에 원장실·상담실·치료실의 구획이 잡혔습니다", "alt": "새로 세운 벽과 둥근 문틀 너머로 작업이 이어지는 공사 현장"}
+    {"src": "assets/img/space-reception.webp", "title": "접수대", "caption": "들어서면 먼저 보이는 접수대입니다", "alt": "소율한의원 로고가 걸린 흰 벽 앞의 접수대와 오른쪽의 혈압계"},
+    {"src": "assets/img/space-lobby.webp", "title": "대기 공간", "caption": "접수대 옆 소파에서 기다리실 수 있습니다", "alt": "둥근 나무 문틀 옆으로 접수대와 아이보리색 소파가 놓인 대기 공간"},
+    {"src": "assets/img/space-waiting.webp", "title": "대기실", "caption": "창가 쪽에도 소파를 두었습니다", "alt": "유리 출입문 양옆으로 아이보리색 소파 두 개가 놓인 대기실"},
+    {"src": "assets/img/space-plant.webp", "title": "작은 화단", "caption": "대기실 한쪽의 초록", "alt": "둥근 화단에 심은 초록 식물과 은은한 조명"},
+    {"src": "assets/img/space-hall.webp", "title": "복도", "caption": "둥근 벽을 따라 진료실과 검사실로 이어집니다", "alt": "둥글게 깎은 벽과 유리문이 있는 밝은 복도"},
+    {"src": "assets/img/space-consult.webp", "title": "진료실", "caption": "이야기를 충분히 나누는 곳", "alt": "흰 책상과 모니터, 책장이 있는 진료실"},
+    {"src": "assets/img/space-exam.webp", "title": "검사실", "caption": "체열 검사를 하는 공간", "alt": "커튼 옆에 검사 장비와 모니터가 놓인 검사실"},
+    {"src": "assets/img/space-hearing.webp", "title": "청력 검사실", "caption": "방음 부스에서 청력을 확인합니다", "alt": "작은 창이 난 방음 부스와 헤드폰, 검사 장비가 놓인 책상"},
+    {"src": "assets/img/space-treat-hall.webp", "title": "치료실", "caption": "커튼으로 나뉜 치료 공간", "alt": "커튼과 낮은 벽으로 나뉜 치료 공간이 이어진 모습"},
+    {"src": "assets/img/space-treat.webp", "title": "치료 베드", "caption": "조용하고 편하게 치료받으실 수 있도록", "alt": "갈색 치료 베드 두 개와 벽에 걸린 치료 기구"},
+    {"src": "assets/img/space-logo.webp", "title": "로고 사인", "caption": "입구에서 맞이하는 이름", "alt": "아이보리색 벽에 붙은 갈색 소율한의원 로고"},
+    {"src": "assets/img/space-entrance.webp", "title": "출입문", "caption": "계단으로 한 층, 2층 202호", "alt": "계단참 옆 소율한의원 세로 간판과 유리 출입문"}
   ],
 
   "equipment": [],

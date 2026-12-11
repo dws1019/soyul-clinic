@@ -306,4 +306,30 @@
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(mark); } }, { passive: true });
     mark();
   })();
+
+  /* ---------- 화면에 들어올 때 살짝 떠오르며 나타나기 ----------
+     '동작 줄이기'를 켰거나 IntersectionObserver 가 없으면 아무것도 숨기지 않는다. */
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var sel = ['main .section .sec-head', 'main .section .sec-title', 'main .ledger__title', 'main .ledger__body > *',
+      'main .shots .shot', 'main .photos .photo', 'main .clinics > li', 'main .promises > li', 'main .facts > div',
+      'main .wide-photo', 'main .profile__photo', 'main .profile__text', 'main .place > *', 'main .page-head > *', 'main .next-links a'];
+    var els = $$(sel.join(','));
+    if (!els.length) return;
+    var vh = window.innerHeight || 800;
+    var io = new IntersectionObserver(function (ents) {
+      ents.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el) {
+      if (el.closest('.hero')) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.92 && r.bottom > 0) return;   // 처음부터 보이는 것은 그대로
+      var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      if (/\b(shot|photo|promises|clinics|facts)\b/.test(el.parentElement.className) || el.parentElement.tagName === 'OL' || el.parentElement.tagName === 'UL' || el.parentElement.tagName === 'DL')
+        el.style.setProperty('--rv-d', Math.min(sib, 5) * 0.08 + 's');
+      el.classList.add('rv');
+      io.observe(el);
+    });
+  })();
 })();
