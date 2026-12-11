@@ -20,8 +20,8 @@ window.SOYUL_DATA = {
     "nameEn": "Soyul Korean Medicine Clinic",
     "director": "오지현",
     "phone": "02-6338-1207",
-    "openLabel": "2026년 12월 초 개원 예정",
-    "openDate": "",
+    "openLabel": "2026년 12월 10일 개원",
+    "openDate": "2026-12-10",
     "bizNo": ""
   },
 
